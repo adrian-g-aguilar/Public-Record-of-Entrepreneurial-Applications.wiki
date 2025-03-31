@@ -2,4 +2,4 @@
 
 > `iso.org.dod.internet.private.enterprise.sofoggyc2cllc (1.3.6.1.4.1.57219)` [baseOID](https://oid-base.com/get/1.3.6.1.4.1.57219)
 > `iso.org.dod.internet.private.enterprise.worldmediagroupllc (1.3.6.1.4.1.62240)` [baseOID](https://oid-base.com/get/1.3.6.1.4.1.62240)
-> `iso.org.dod.internet.private.enterprise.adriangonzagageaguilar (1.3.6.1.4.1.61779)` [baseOID](https://oid-base.com/get/1.3.6.1.4.1.61779)
+
